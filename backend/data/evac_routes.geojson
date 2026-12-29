@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "description": "演示用预存逃生折线，site_id 对应 oilfield_sites.json；坐标为 WGS84 lon,lat",
+  "features": [
+    {"type": "Feature", "properties": {"site_id": "site-nw-a", "name": "西北A区上风向疏散"}, "geometry": {"type": "LineString", "coordinates": [[107.42, 40.12], [107.48, 40.16], [107.52, 40.19]]}},
+    {"type": "Feature", "properties": {"site_id": "site-sw-b", "name": "西南B区高地疏散"}, "geometry": {"type": "LineString", "coordinates": [[106.52, 29.52], [106.58, 29.56], [106.62, 29.6]]}},
+    {"type": "Feature", "properties": {"site_id": "site-ordos", "name": "鄂尔多斯硬化路撤离"}, "geometry": {"type": "LineString", "coordinates": [[109.72, 39.58], [109.78, 39.62], [109.85, 39.65]]}},
+    {"type": "Feature", "properties": {"site_id": "site-tlm", "name": "塔里木侧上风向"}, "geometry": {"type": "LineString", "coordinates": [[84.88, 40.98], [84.95, 41.02], [85.02, 41.05]]}},
+    {"type": "Feature", "properties": {"site_id": "site-xj-klm", "name": "克拉玛依上风向撤离（演示）"}, "geometry": {"type": "LineString", "coordinates": [[84.82, 45.58], [84.74, 45.62], [84.65, 45.67]]}},
+    {"type": "Feature", "properties": {"site_id": "site-xj-krl", "name": "库尔勒侧高地疏散（演示）"}, "geometry": {"type": "LineString", "coordinates": [[86.10, 41.74], [86.18, 41.78], [86.25, 41.82]]}},
+    {"type": "Feature", "properties": {"site_id": "site-xj-hm", "name": "哈密戈壁硬化路撤离（演示）"}, "geometry": {"type": "LineString", "coordinates": [[93.48, 43.58], [93.42, 43.62], [93.35, 43.66]]}},
+    {"type": "Feature", "properties": {"site_id": "site-zhun", "name": "准噶尔东缘上风向（演示）"}, "geometry": {"type": "LineString", "coordinates": [[89.20, 44.32], [89.12, 44.36], [89.05, 44.40]]}},
+    {"type": "Feature", "properties": {"site_id": "site-bohai", "name": "渤海湾向陆侧"}, "geometry": {"type": "LineString", "coordinates": [[118.52, 38.84], [118.45, 38.88], [118.38, 38.9]]}}
+  ]
+}

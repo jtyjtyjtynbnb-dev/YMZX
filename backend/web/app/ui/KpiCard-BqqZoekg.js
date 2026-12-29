@@ -1,0 +1,1 @@
+import{j as s,c as l,b as t,t as a,n as r}from"./index-DqvAYRF0.js";const n={class:"label"},i={class:"value"},d={__name:"KpiCard",props:{label:{type:String,required:!0},value:{type:[String,Number],default:"—"},tone:{type:String,default:""}},setup(e){return(c,o)=>(s(),l("div",{class:r(["kpi",e.tone])},[t("div",n,a(e.label),1),t("div",i,a(e.value),1)],2))}};export{d as _};

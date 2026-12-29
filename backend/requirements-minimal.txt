@@ -1,0 +1,7 @@
+# 本地演示（默认 SQLite）：无需 PostgreSQL / 无需 psycopg2
+# 使用下限而非死锁版本，避免在已装新版的机器上降级（Flask 2.2/3.x 均可运行）
+Flask>=2.2,<4
+SQLAlchemy>=1.4,<3
+requests>=2.31,<3
+prometheus-flask-exporter>=0.23,<1
+python-dotenv>=1.0,<2

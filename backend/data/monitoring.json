@@ -1,0 +1,75 @@
+{
+  "sites": [
+    {
+      "id": "well-01",
+      "name": "K14水源井",
+      "type": "水源井",
+      "status": "检修",
+      "pressure": 1.02,
+      "flow": 21.7,
+      "temperature": 35.2
+    },
+    {
+      "id": "well-02",
+      "name": "1#注水井",
+      "type": "注水井",
+      "status": "运行",
+      "pressure": 0.88,
+      "flow": 19.4,
+      "temperature": 31.5
+    },
+    {
+      "id": "station-01",
+      "name": "一号集输站",
+      "type": "集输站",
+      "status": "运行",
+      "pressure": 2.45,
+      "flow": 128.0,
+      "temperature": 46.1
+    },
+    {
+      "id": "boiler-01",
+      "name": "锅炉房A",
+      "type": "锅炉设备",
+      "status": "检修",
+      "pressure": 1.8,
+      "flow": 62.0,
+      "temperature": 72.5
+    },
+    {
+      "id": "sep-01",
+      "name": "联合站分离器",
+      "type": "联合站",
+      "status": "运行",
+      "pressure": 3.12,
+      "flow": 155.0,
+      "temperature": 51.8
+    }
+  ],
+  "alarms": [
+    {
+      "id": "alarm-001",
+      "site": "K14水源井",
+      "level": "高",
+      "message": "压力超过报警限值 1.00MPa",
+      "time": "2026-10-14 10:21:08",
+      "acknowledged": false
+    },
+    {
+      "id": "alarm-002",
+      "site": "锅炉房A",
+      "level": "中",
+      "message": "设备进入检修状态",
+      "time": "2026-10-14 09:48:22",
+      "acknowledged": false
+    },
+    {
+      "id": "alarm-003",
+      "site": "一号集输站",
+      "level": "低",
+      "message": "流量波动需要关注",
+      "time": "2026-10-14 08:15:40",
+      "acknowledged": true
+    }
+  ]
+}
